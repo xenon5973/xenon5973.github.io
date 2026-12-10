@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧一欧二欧三_欧一欧二欧三是什么_欧一欧二欧三分级科普</title>
+<meta name="description" content="欧一欧二欧三全解：从定义、分级标准到场景应用，梳理欧一欧二欧三的判定逻辑与常见误区，帮助你快速建立清晰认知。">
+<meta name="keywords" content="欧一欧二欧三,欧一欧二欧三是什么,欧一欧二欧三分级,欧一欧二欧三标准">
+<meta name="author" content="欧一欧二欧三研究所">
+<link rel="canonical" href="https://www.ou1ou2ou3.example.com/">
+<meta property="og:title" content="欧一欧二欧三_欧一欧二欧三是什么_欧一欧二欧三分级科普">
+<meta property="og:description" content="欧一欧二欧三全解：从定义、分级标准到场景应用，梳理欧一欧二欧三的判定逻辑与常见误区。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-deep:#1d4d66;
+  --brand-soft:#e6f1f5;
+  --accent:#d98b39;
+  --accent-soft:#fbeee0;
+  --ink:#1f2d35;
+  --ink-2:#43555f;
+  --line:#d5e2e8;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,61,78,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.06em;color:var(--brand-deep)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0;font-size:.94rem}
+.nav-links a{padding:.25rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a:focus-visible{border-bottom-color:var(--accent);text-decoration:none}
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);
+  font-size:1.15rem;border-radius:10px;padding:.3rem .7rem;cursor:pointer}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem 4vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{border-top:1px solid var(--line)}
+  .nav-links a{display:block;padding:.7rem 0}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(47,111,143,.16),transparent 60%),
+    radial-gradient(700px 380px at 92% 0%,rgba(217,139,57,.15),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(1.6rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#8a5218;font-size:.82rem;
+  padding:.25rem .8rem;border-radius:999px;letter-spacing:.08em;margin-bottom:.9rem}
+h1{font-size:clamp(1.65rem,3.6vw,2.6rem);line-height:1.35;margin:0 0 .9rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid var(--accent-soft)}
+.lede{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;border-radius:999px;padding:.72rem 1.5rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,143,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(20,45,58,.82));
+  color:#fff;font-size:.84rem;padding:2.4rem 1rem .8rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem .9rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stat small{color:var(--ink-2);font-size:.8rem}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;line-height:1.4}
+h2::before{content:"";display:inline-block;width:.42em;height:.42em;background:var(--accent);
+  border-radius:3px;margin-right:.5em;vertical-align:.12em}
+h3{font-size:1.08rem;margin:0 0 .45rem}
+.section-head p{margin:0;color:var(--ink-2)}
+
+.cards{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,61,78,.13);border-color:#b8d2dd}
+.card p{color:var(--ink-2);margin:.4rem 0 0;font-size:.95rem}
+.badge{display:inline-block;font-size:.76rem;background:var(--brand-soft);color:var(--brand-deep);
+  padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem;letter-spacing:.06em}
+.card.hi{border-color:#f0d3ae;background:linear-gradient(180deg,#fff 40%,var(--accent-soft))}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;cursor:pointer;transition:all .18s ease}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{font:inherit;font-size:.92rem;padding:.5rem .9rem;border:1px solid var(--line);
+  border-radius:999px;background:#fff;min-width:13rem;color:var(--ink)}
+.search-box input::placeholder{color:#8fa3ad}
+.search-box button{font:inherit;font-size:.9rem;background:var(--brand-soft);color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;cursor:pointer}
+.search-box button:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:1.6rem;text-align:center;color:var(--ink-2)}
+@media (max-width:720px){.search-box{margin-left:0;width:100%}.search-box input{flex:1;min-width:0}}
+
+/* article list */
+.article-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease}
+.article:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,61,78,.13)}
+.article img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.article .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.article .meta{font-size:.78rem;color:#7b8f99;letter-spacing:.04em}
+.article p{margin:0;color:var(--ink-2);font-size:.93rem}
+.article .foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.85rem}
+.icon-btn{background:none;border:1px solid transparent;border-radius:999px;padding:.25rem .6rem;
+  cursor:pointer;font:inherit;font-size:.84rem;color:var(--ink-2);transition:all .16s ease;line-height:1.4}
+.icon-btn:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.icon-btn.liked{color:#c2410c;background:#fff3e8}
+.icon-btn.saved{color:var(--brand-deep);background:var(--brand-soft);border-color:#b8d2dd}
+
+/* steps timeline */
+.timeline{position:relative;margin:0;padding:0;list-style:none;display:grid;gap:1.1rem}
+.timeline::before{content:"";position:absolute;left:1.05rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding-left:3rem}
+.timeline .dot{position:absolute;left:0;top:.1rem;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);color:var(--brand-deep);display:grid;place-items:center;
+  font-weight:700;font-size:.9rem}
+.timeline h3{margin-bottom:.2rem}
+.timeline p{margin:0;color:var(--ink-2)}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:35rem;font-size:.93rem}
+caption{caption-side:top;text-align:left;padding:.9rem 1rem;font-weight:700;color:var(--brand-deep);border-bottom:1px solid var(--line)}
+th,td{padding:.75rem 1rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#fbfdfe}
+tbody tr:last-child td{border-bottom:none}
+
+/* quote + faq */
+.quote{background:linear-gradient(135deg,var(--brand-deep),#2f6f8f);color:#fff;border-radius:18px;
+  padding:clamp(1.6rem,4vw,2.6rem);box-shadow:var(--shadow)}
+.quote p{margin:0 0 .8rem;font-size:clamp(1.02rem,2vw,1.2rem);line-height:1.8}
+.quote footer{font-size:.88rem;opacity:.85}
+.faq{display:grid;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.1rem .2rem;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;padding:.9rem 1rem;font-weight:600;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq .faq-body{padding:0 1rem 1rem;color:var(--ink-2);font-size:.95rem}
+
+/* footer */
+footer.site{background:#16323f;color:#c9dbe3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .6rem}
+footer.site a{color:#bdd5df}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;font-size:.92rem}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#9bb6c1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.foot-tools{display:flex;flex-wrap:wrap;gap:.5rem}
+.foot-tools button{font:inherit;font-size:.82rem;background:rgba(255,255,255,.1);color:#e4eff4;
+  border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.foot-tools button:hover{background:rgba(255,255,255,.2)}
+
+/* toast + top */
+#toast{position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,1rem);background:#16323f;color:#fff;
+  padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:80;max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:4vw;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;z-index:70}
+#toTop.show{display:block}
+#toTop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">欧一欧二欧三<span> · 认知指南</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">概念概览</a></li>
+        <li><a href="#grades">分级解析</a></li>
+        <li><a href="#compare">对照表</a></li>
+        <li><a href="#cases">场景案例</a></li>
+        <li><a href="#news">资讯速览</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">概念梳理 · 分级科普</span>
+        <h1 id="hero-title">欧一欧二欧三：一套<em>可读、可比、可用</em>的分级认知框架</h1>
+        <p class="lede">“欧一欧二欧三”常被用来描述同一事物由轻到重、由基础到进阶的三个层次。本文从概念边界、判定标准、场景应用到常见误区逐层拆解，让欧一欧二欧三不再只是一句口头标签，而成为可沟通、可对照的判断依据。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#grades">开始了解分级</a>
+          <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+        </div>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><b>3</b><small>核心层级</small></div>
+          <div class="stat" role="listitem"><b>12</b><small>判定维度</small></div>
+          <div class="stat" role="listitem"><b>6</b><small>典型场景</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="会议桌上整理欧一欧二欧三分级笔记与资料" width="900" height="620" loading="eager">
+        <figcaption>把模糊的“欧一欧二欧三”整理成可对照的层级笔记，是理解分级的第一步。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="overview-title">欧一欧二欧三到底是什么</h2>
+        <p>要讨论欧一欧二欧三，先把三件事说清楚：它描述的对象、它划分的依据、它能解决什么问题。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="badge">欧一</span>
+          <h3>基础层：先有清晰边界</h3>
+          <p>欧一通常指最基础、最容易识别的层级。特征是标准单一、门槛低、覆盖广，适合作为入门参照。谈欧一时，重点是“有没有”，而不是“好不好”。</p>
+        </article>
+        <article class="card">
+          <span class="badge">欧二</span>
+          <h3>进阶层：开始看细节</h3>
+          <p>欧二意味着在满足基础条件之后，进一步考察稳定性和细节完成度。欧二往往对应“合格且有提升空间”的状态，是实际讨论中出现频率最高的一档。</p>
+        </article>
+        <article class="card hi">
+          <span class="badge">欧三</span>
+          <h3>高阶层：强调一致与持续</h3>
+          <p>欧三不是简单叠加数量，而是要求各项表现趋于一致并且能长期保持。欧三的判断更依赖横向对照与时间验证，属于需要证据支撑的层级。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRADES -->
+  <section id="grades" aria-labelledby="grades-title" style="background:linear-gradient(180deg,#fff,var(--bg))">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="grades-title">欧一欧二欧三的判定路径</h2>
+        <p>把分级拆成顺序清晰的四步，可以显著减少对欧一欧二欧三的误判，也便于团队内部统一口径。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="dot" aria-hidden="true">1</span>
+          <h3>确定对象与范围</h3>
+          <p>先明确要分级的是产品、内容、服务还是表现状态。欧一欧二欧三在不同对象上的权重并不相同，范围不清会导致后续标准漂移。</p>
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true">2</span>
+          <h3>列出维度并赋权</h3>
+          <p>常见维度包括完整度、稳定性、一致性、可持续性与体验细节。欧一优先看完整度，欧二重点看稳定，欧三则必须以一致性和持续性为核心。</p>
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true">3</span>
+          <h3>设定门槛与升降规则</h3>
+          <p>为欧一设最低门槛，为欧二设稳定期要求，为欧三设复检机制。缺少升降规则的欧一欧二欧三分级，很容易变成一次性标签。</p>
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true">4</span>
+          <h3>记录证据并定期复核</h3>
+          <p>欧三级别尤其需要证据留痕：对照记录、时间样本、异常处理过程。欧一欧二欧三的可信度，来自可回看的判断依据。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare" aria-labelledby="compare-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="compare-title">欧一欧二欧三对照表</h2>
+        <p>下面这张表把三个层级放在同一视野里比较，便于在沟通中快速定位当前所处的位置。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>欧一欧二欧三核心差异对照</caption>
+          <thead>
+            <tr><th scope="col">对比项</th><th scope="col">欧一</th><th scope="col">欧二</th><th scope="col">欧三</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>关注重点</td><td>是否具备</td><td>是否稳定</td><td>是否一致并可延续</td></tr>
+            <tr><td>判断难度</td><td>低，易识别</td><td>中，需样本</td><td>高，需时间验证</td></tr>
+            <tr><td>典型表现</td><td>基础可用</td><td>细节完整</td><td>长期稳定输出</td></tr>
+            <tr><td>常见风险</td><td>标准过松</td><td>指标堆砌</td><td>证据不足</td></tr>
+            <tr><td>升级条件</td><td>补齐必需项</td><td>通过稳定期</td><td>复检与横评达标</td></tr>
+            <tr><td>沟通成本</td><td>低</td><td>中</td><td>较高</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE / FILTER -->
+  <section id="cases" aria-labelledby="cases-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="cases-title">场景案例与观察笔记</h2>
+        <p>以下笔记按层级标签归类，可点击标签筛选，也可以在搜索框里输入关键词实时过滤，帮助你更快找到与欧一欧二欧三相关的具体情形。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按层级筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="a" aria-pressed="false">欧一</button>
+          <button class="chip" data-filter="b" aria-pressed="false">欧二</button>
+          <button class="chip" data-filter="c" aria-pressed="false">欧三</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="caseSearch" placeholder="搜索案例关键词，如“稳定”" aria-label="搜索案例">
+          <button type="button" id="caseSearchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="article-grid" id="caseGrid">
+        <article class="article" data-tag="a">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="团队围坐讨论欧一层级的基础判定标准" loading="lazy" width="800" height="450">
+          <div class="body">
+            <div class="meta">欧一 · 入门观察</div>
+            <h3>从“有没有”开始：欧一的边界感</h3>
+            <p>欧一的判断更适合用清单式方法：必需项齐备即进入欧一，不必过早纠结排序。清单越短，欧一的识别效率越高，也越不容易被主观印象带偏。</p>
+            <div class="foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">48</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="b">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="工作台前的记录本体现欧二稳定期观察" loading="lazy" width="800" height="450">
+          <div class="body">
+            <div class="meta">欧二 · 稳定期</div>
+            <h3>欧二分级的稳定期该怎么设</h3>
+            <p>欧二的关键词是“稳定”。建议给欧二设置连续观察窗口，窗口内不出现明显回退才升级。稳定期过长会让欧二变得保守，过短则容易把偶发现象误判为常态。</p>
+            <div class="foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">63</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="c">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="数据看板用于验证欧三层级的一致性表现" loading="lazy" width="800" height="450">
+          <div class="body">
+            <div class="meta">欧三 · 一致性</div>
+            <h3>欧三需要的不是更多，而是更一致</h3>
+            <p>进入欧三后，单一亮点不再构成充分条件。更常见的情形是：各项指标都还不错，但彼此之间波动较大。欧三要求的是横向一致与纵向延续同时成立。</p>
+            <div class="foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">91</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="a">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="小组成员交流欧一判定清单的填写方式" loading="lazy" width="800" height="450">
+          <div class="body">
+            <div class="meta">欧一 · 口径统一</div>
+            <h3>欧一口径不统一，会连带影响欧二</h3>
+            <p>很多分级争议其实发生在欧一阶段：同一件事有人算达标有人不算。先把欧一的必需项写成可验证条目，欧二与欧三的讨论才有共同起点。</p>
+            <div class="foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">37</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="b">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="明亮办公环境中的欧二细节复核工作" loading="lazy" width="800" height="450">
+          <div class="body">
+            <div class="meta">欧二 · 细节复核</div>
+            <h3>欧二复核：看细节，也看回落</h3>
+            <p>欧二复核常被忽略的是“回落幅度”。允许小波动，但要有边界。将回落幅度写入欧二说明中，可以让分级结果更稳定，也更经得起复盘。</p>
+            <div class="foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">55</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="c">
+          <img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=800&q=70" alt="长期记录本体现欧三层级的持续跟踪" loading="lazy" width="800" height="450">
+          <div class="body">
+            <div class="meta">欧三 · 长期跟踪</div>
+            <h3>把欧三的判断交给时间</h3>
+            <p>短期内的优异常有偶然性。欧三更适合按季度回看：样本是否足够、结论是否一致、异常是否被解释。时间越充分，欧一欧二欧三的分层才越有说服力。</p>
+            <div class="foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">74</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配的案例，试试“稳定”“一致”“清单”等关键词，或切换上方层级标签。</p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="news-title">欧一欧二欧三资讯速览</h2>
+        <p>围绕分级方法与实践反馈，这里汇总近期值得留意的观察方向，帮助你把欧一欧二欧三用得更稳。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="badge">方法</span>
+          <h3>分级说明从“形容词”转向“条件句”</h3>
+          <p>越来越多团队把欧一欧二欧三的定义从“较好”“很高”这类形容词，改为“满足 A 且连续 B 期不出现 C”的条件句，可验证性明显提升。</p>
+        </article>
+        <article class="card">
+          <span class="badge">实践</span>
+          <h3>欧二成为讨论最集中的层级</h3>
+          <p>在实际沟通中，欧一与欧三的争议相对少，欧二因为处在过渡位置，最需要细化标准。为欧二补充说明文档，能显著降低来回确认的成本。</p>
+        </article>
+        <article class="card">
+          <span class="badge">趋势</span>
+          <h3>欧三复检机制逐渐常态化</h3>
+          <p>欧三不再是“一次评定、长期有效”。定期复检与样本更新正在成为常规动作，也让欧一欧二欧三整体更具动态特征。</p>
+        </article>
+        <article class="card">
+          <span class="badge">提示</span>
+          <h3>避免把数量当作唯一尺度</h3>
+          <p>把条目数量直接等同于层级，是欧一欧二欧三常见的误用。数量只说明覆盖范围，稳定性与一致性才决定能否进入更高层级。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section aria-labelledby="quote-title">
+    <div class="wrap">
+      <div class="quote">
+        <h2 id="quote-title" style="color:#fff">一句总结</h2>
+        <p>欧一解决“有没有”，欧二回答“稳不稳”，欧三检验“能不能一直稳且彼此一致”。把这三句话记住，大多数关于欧一欧二欧三的分歧都能回到可讨论的层面。</p>
+        <footer>—— 欧一欧二欧三研究所 · 分级观察笔记</footer>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">关于欧一欧二欧三的常见问答</h2>
+        <p>点击问题即可展开，以下是整理频率最高的疑问。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>欧一欧二欧三必须按顺序升级吗？</summary>
+          <div class="faq-body">通常建议按顺序理解，因为欧一的基础条件往往是欧二与欧三的前提。但在实际操作中，可以先建立欧三的观察机制，再回头补欧一的清单条目，只是表述时要说明当前所处阶段，避免层级混淆。</div>
+        </details>
+        <details>
+          <summary>欧二和欧三的边界为什么最容易模糊？</summary>
+          <div class="faq-body">因为两者都不只看单点表现。欧二强调稳定，欧三强调一致且可持续，差别在于观察时间与横向对照。建议给欧三明确加入复检周期与样本要求，边界会立刻清楚很多。</div>
+        </details>
+        <details>
+          <summary>欧一欧二欧三可以用于描述人吗？</summary>
+          <div class="faq-body">可以，但需要格外注意表述方式。用于描述能力或状态时，应聚焦具体行为与可观察结果，避免把人简单贴标签。欧一欧二欧三更适合作为沟通工具，而不是评价终点。</div>
+        </details>
+        <details>
+          <summary>如果三项都很好，是不是就一定是欧三？</summary>
+          <div class="faq-body">不一定。欧三还要求一致性与延续性。三项都很好但波动明显，仍可能停留在欧二。判断欧三时，建议同时看长期记录与异常处理过程，而不是只看某一次的峰值表现。</div>
+        </details>
+        <details>
+          <summary>怎样让欧一欧二欧三的结论更有说服力？</summary>
+          <div class="faq-body">三点最有效：写明判定条件、保留对照样本、记录升降级理由。当欧一欧二欧三背后有可回看的证据链时，结论自然更稳，也更容易在团队间达成共识。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>欧一欧二欧三 · 认知指南</h4>
+        <p style="margin:0;font-size:.93rem;max-width:26em">专注欧一欧二欧三的概念梳理、分级方法与场景观察，用清晰的标准替代模糊的描述，让每一次讨论都有共同的参照坐标。</p>
+      </div>
+      <div>
+        <h4>页内导航</h4>
+        <ul>
+          <li><a href="#overview">概念概览</a></li>
+          <li><a href="#grades">分级解析</a></li>
+          <li><a href="#compare">对照表</a></li>
+          <li><a href="#cases">场景案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#news">资讯速览</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#main">回到顶部内容</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 欧一欧二欧三研究所 · 内容为分级方法科普与场景整理</span>
+      <div class="foot-tools">
+        <button type="button" id="copyLink">复制本页链接</button>
+        <button type="button" id="shareBtn">分享提示</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .article'));
+  var searchInput = document.getElementById('caseSearch');
+  var searchBtn = document.getElementById('caseSearchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.getAttribute('data-tag') === activeTag;
+      var textOk = q === '' || card.textContent.toLowerCase().indexOf(q) > -1;
+      var visible = tagOk && textOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        num.textContent = n - 1;
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      } else {
+        num.textContent = n + 1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.classList.remove('saved');
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '已收藏';
+        showToast('已收藏这条观察笔记');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：可直接复制本页链接发送给同事一起对照欧一欧二欧三');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.ou1ou2ou3.example.com/#website",
+      "url": "https://www.ou1ou2ou3.example.com/",
+      "name": "欧一欧二欧三认知指南",
+      "description": "欧一欧二欧三的概念梳理、分级方法与场景观察。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.ou1ou2ou3.example.com/#org",
+      "name": "欧一欧二欧三研究所",
+      "url": "https://www.ou1ou2ou3.example.com/",
+      "description": "专注欧一欧二欧三分级方法整理与场景记录。"
+    },
+    {
+      "@type": "Article",
+      "headline": "欧一欧二欧三：一套可读、可比、可用的分级认知框架",
+      "description": "从定义、判定路径、对照表到场景案例，系统梳理欧一欧二欧三的分级逻辑与常见误区。",
+      "about": ["欧一欧二欧三","分级标准","认知框架"],
+      "inLanguage": "zh-CN",
+      "author": {"@id": "https://www.ou1ou2ou3.example.com/#org"},
+      "publisher": {"@id": "https://www.ou1ou2ou3.example.com/#org"},
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "mainEntityOfPage": "https://www.ou1ou2ou3.example.com/"
+    }
+  ]
+}
+</script>
+</body>
+</html>
